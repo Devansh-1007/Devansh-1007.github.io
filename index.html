@@ -3,396 +3,762 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Devansh Choudhary · Software Engineer, Backend and AI</title>
-<meta name="description" content="Devansh Choudhary, software engineer in Pune. C#/.NET backend: REST APIs, bank integrations and SQL Server, plus Python/FastAPI and React. IIT (BHU) Varanasi, GPA 9.23/10.">
+<title>Devansh Choudhary · Software engineer, backend and AI</title>
+<meta name="description" content="Devansh Choudhary, software engineer in Pune. C#, ASP.NET Core and SQL Server backends for payments and lending, Python/FastAPI AI services, and loglet, a Kafka-style broker in Java. IIT (BHU) Varanasi.">
 <link rel="canonical" href="https://devansh-1007.github.io/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://devansh-1007.github.io/">
-<meta property="og:title" content="Devansh Choudhary · Software Engineer, Backend and AI">
-<meta property="og:description" content="REST APIs, backend services and bank integrations in C#, ASP.NET Core and SQL Server, plus Python/FastAPI and React. Pune, India.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' fill='%23fff'%3EDC%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Devansh Choudhary · Software engineer, backend and AI">
+<meta property="og:description" content="Backends in C#, ASP.NET Core and SQL Server for payments and lending, Python/FastAPI AI services, and a Kafka-style broker in Java. Pune, India.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151513'/%3E%3Crect x='12' y='16' width='14' height='8' fill='%23e2451b'/%3E%3Crect x='12' y='28' width='28' height='8' fill='%23e2451b'/%3E%3Crect x='12' y='40' width='40' height='8' fill='%23e2451b'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Devansh Choudhary","jobTitle":"Software Engineer","url":"https://devansh-1007.github.io/","sameAs":["https://github.com/Devansh-1007","https://www.linkedin.com/in/devansh-choudhary1007"],"alumniOf":"Indian Institute of Technology (BHU) Varanasi","address":{"@type":"PostalAddress","addressLocality":"Pune","addressRegion":"Maharashtra","addressCountry":"IN"}}</script>
+<script>
+document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?'':' anim');
+setTimeout(function(){document.documentElement.classList.remove('anim')},3500);
+</script>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap">
 <style>
 :root{
-  --bg:#fbfbf9;--surface:#fff;--sunk:#f6f6f3;--ink:#15171c;--ink-2:#454b55;--ink-3:#656c78;
-  --line:#e4e4de;--chip:#f0f1ed;--accent:#0f766e;--accent-ink:#0b615a;--accent-soft:#e2f2ef;--on-accent:#fff;
-  --shadow:0 1px 2px rgba(16,24,40,.04),0 6px 20px rgba(16,24,40,.05);
-  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --mono:ui-monospace,"Cascadia Code","SF Mono",Menlo,Consolas,monospace;
+  --bg:#f3f1ec;--bg-2:#ebe8e1;--ink:#151513;--ink-2:#4b4a45;--ink-3:#6b6962;--line:#d9d5cc;--line-2:#bfbab0;
+  --acc:#e2451b;--acc-ink:#b23511;
+  --sans:"Switzer",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Newsreader",ui-serif,Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --pad:clamp(20px,4vw,56px);--gut:clamp(16px,2vw,28px);--max:1320px;
+  --ease:cubic-bezier(.2,.7,.1,1);
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0c0f13;--surface:#12161c;--sunk:#0f1318;--ink:#e9ebee;--ink-2:#b5bac3;--ink-3:#8c939e;
-    --line:#242a33;--chip:#1a1f27;--accent:#2dd4bf;--accent-ink:#5eead4;--accent-soft:rgba(45,212,191,.12);--on-accent:#04201d;--shadow:none}
+  :root{--bg:#0f0f0e;--bg-2:#171715;--ink:#ecebe5;--ink-2:#b8b6ae;--ink-3:#8e8c85;--line:#2a2926;--line-2:#45433f;--acc:#ff6b3d;--acc-ink:#ff7a4f}
 }
+.band{--bg:#151513;--bg-2:#1d1d1b;--ink:#ecebe5;--ink-2:#b8b6ae;--ink-3:#8e8c85;--line:#2f2e2b;--line-2:#4a4844;--acc:#ff6b3d;--acc-ink:#ff7a4f;background:var(--bg);color:var(--ink)}
+@media (prefers-color-scheme:dark){.band{--bg:#1a1a18;--bg-2:#222220;border-block:1px solid #2a2926}}
+
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
-a{color:var(--accent-ink);text-underline-offset:3px;overflow-wrap:anywhere}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-svg.i{width:17px;height:17px;flex:none}
-code{font-family:var(--mono);font-size:.9em}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:no-preference){html:not(.lenis){scroll-behavior:smooth}}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+::selection{background:var(--acc);color:#fff}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+p,li,dd{text-wrap:pretty}
+code{font:400 .9em var(--mono)}
+.mono{font-family:var(--mono);font-size:.8125rem;line-height:1.5}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+.l{grid-column:1/span 3}
+.r{grid-column:4/-1}
+@media (max-width:900px){.l,.r{grid-column:1/-1}}
 .skip{position:absolute;left:-9999px}
-.skip:focus{left:16px;top:12px;z-index:20;background:var(--surface);padding:8px 12px;border-radius:8px}
+.skip:focus{left:12px;top:12px;z-index:50;background:var(--ink);color:var(--bg);padding:8px 12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+svg.i{width:.9em;height:.9em;vertical-align:-.08em;flex:none}
 
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap}
-.mark{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--accent);color:var(--on-accent);font-size:13px;font-weight:700;letter-spacing:.02em}
-.nav{display:flex;gap:2px;margin-left:auto}
-.nav a{padding:6px 10px;border-radius:8px;color:var(--ink-2);text-decoration:none;font-size:14.5px}
-.nav a:hover{background:var(--chip);color:var(--ink)}
-.top .btn{height:36px;padding:0 14px;font-size:14px}
-@media (max-width:760px){.nav{display:none}.top .btn{margin-left:auto}}
+.top{position:sticky;top:0;z-index:20;background:var(--bg)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.brand{font-weight:600;letter-spacing:-.015em;text-decoration:none;white-space:nowrap}
+.brand:hover{color:inherit}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{font:500 .8125rem var(--mono);color:var(--ink-2);text-decoration:none;transition:color .15s}
+.nav a span{color:var(--ink-3);margin-right:6px;transition:color .15s}
+.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+.nav a[aria-current] span{color:var(--acc-ink)}
+.top .res{display:inline-flex;align-items:center;gap:8px;font:500 .8125rem var(--mono);text-decoration:none;border:1px solid var(--line-2);padding:7px 12px;border-radius:2px;transition:border-color .15s}
+.top .res:hover{border-color:var(--ink);color:var(--ink)}
+.progress{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line)}
+.progress i{display:block;height:100%;background:var(--acc);transform-origin:0 50%;transform:scaleX(0)}
+@media (max-width:820px){.nav{display:none}.top .res{margin-left:auto}}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:border-color .15s,filter .15s}
-.btn:hover{border-color:var(--ink-3)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn.primary:hover{filter:brightness(1.08)}
+.hero{padding-block:clamp(28px,6vw,72px) clamp(8px,2vw,24px)}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin:0 0 clamp(32px,6vw,72px);padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--ink-3)}
+.meta b{font-weight:500;color:var(--ink)}
+.name{font-weight:600;font-size:clamp(3.3rem,13vw,12.25rem);line-height:.88;letter-spacing:-.055em;margin:0 0 clamp(40px,6vw,80px)}
+.name .w{display:block;overflow:hidden;padding:0 .02em .14em;margin:0 -.02em -.14em}
+.name .w2{padding-left:calc(25% + .02em)}
+@media (max-width:700px){.name{font-size:16.5vw}.name .w2{padding-left:.02em}.big small{text-align:left}}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px var(--gut);align-items:start}
+.lead{grid-column:1/span 7}
+.lede{margin:0;font:400 clamp(1.45rem,2.55vw,2.2rem)/1.24 var(--serif);letter-spacing:-.012em}
+.lede em{color:var(--acc-ink)}
+.facts{grid-column:9/-1;margin:0}
+.facts div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{color:var(--ink-3)}
+.facts dd{margin:0}
+@media (max-width:980px){.lead{grid-column:1/-1}.facts{grid-column:1/-1;max-width:560px}}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:clamp(36px,5vw,56px)}
+.btn{display:inline-flex;align-items:center;gap:12px;height:50px;padding:0 22px;border-radius:2px;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none;transition:background-color .2s var(--ease),color .2s}
+.btn:hover{background:var(--acc-ink);color:#fff}
+.btn .mono{opacity:.65;font-size:.75rem}
+.tl{display:inline-flex;align-items:center;gap:6px;font:500 .875rem var(--mono);text-decoration:none;padding:4px 0;border-bottom:1px solid var(--line-2);transition:border-color .15s,color .15s}
+.tl:hover{border-color:currentColor}
 
-.hero{position:relative;padding:76px 0 8px}
-.hero::before{content:"";position:absolute;top:24px;right:0;width:min(520px,90%);height:340px;background-image:radial-gradient(var(--line) 1.3px,transparent 1.3px);background-size:18px 18px;-webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent);mask-image:radial-gradient(closest-side,#000 30%,transparent);pointer-events:none;z-index:-1}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px/1.4 var(--mono);color:var(--accent-ink);background:var(--accent-soft);padding:5px 11px;border-radius:999px;margin:0 0 20px}
-h1{font-size:clamp(2.4rem,7vw,3.75rem);line-height:1.04;letter-spacing:-.03em;margin:0 0 18px;font-weight:760}
-.lead{font-size:clamp(1.05rem,2.3vw,1.28rem);line-height:1.55;color:var(--ink-2);max-width:36em;margin:0 0 16px;text-wrap:pretty}
-.where{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;color:var(--ink-3);font-size:15px;margin:0 0 30px}
-.where span{display:inline-flex;align-items:center;gap:6px}
-.actions{display:flex;flex-wrap:wrap;gap:10px}
-@media (max-width:520px){.actions .btn{flex:1 1 calc(50% - 5px)}.actions .btn.primary{flex-basis:100%}}
+.sec{padding-top:clamp(72px,8.5vw,128px)}
+.sec-head{border-top:1px solid var(--ink);padding-top:18px;margin-bottom:clamp(44px,6vw,88px);row-gap:18px}
+.idx{margin:0;color:var(--ink-3)}
+.idx b{font-weight:500;color:var(--acc-ink);margin-right:10px}
+.sec-head h2{grid-column:4/-1;margin:0;font-weight:500;font-size:clamp(2.05rem,4.5vw,4rem);line-height:1.03;letter-spacing:-.036em;max-width:15.5em;text-wrap:balance}
+@media (max-width:900px){.sec-head h2{grid-column:1/-1}}
+.ln-mask{padding-bottom:.14em;margin-bottom:-.14em}
 
-.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:52px 0 0;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.glance div{background:var(--surface);padding:16px 18px}
-.glance dt{font:600 11.5px/1.3 var(--mono);color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em;margin:0 0 6px}
-.glance dd{margin:0;font-size:15px;line-height:1.45}
-@media (max-width:860px){.glance{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.glance{grid-template-columns:1fr}}
+.org{padding-bottom:clamp(40px,5vw,64px);row-gap:12px}
+.org .when{margin:4px 0 0;color:var(--ink-3)}
+.org h3{margin:0;font-size:clamp(1.7rem,3vw,2.5rem);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.titles{list-style:none;margin:18px 0 0;padding:0;max-width:44em}
+.titles li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:11px 0;border-top:1px solid var(--line)}
+.titles li:last-child{border-bottom:1px solid var(--line)}
+.titles .mono{color:var(--ink-3)}
+.ctx{margin:22px 0 0;max-width:44em;color:var(--ink-2)}
 
-main section{padding:64px 0 8px}
-h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 26px;font-weight:720}
-h3{line-height:1.3}
-p,li{text-wrap:pretty}
-.prose{max-width:44em;color:var(--ink-2);font-size:1.05rem}
-.prose p{margin:0 0 14px}
-.prose b{color:var(--ink);font-weight:600}
+.case{padding:clamp(44px,5vw,72px) 0;border-top:1px solid var(--line);row-gap:20px}
+.case .l p{margin:0}
+.lab{font:500 .8125rem var(--mono)}
+.lab b{font-weight:500;color:var(--acc-ink);margin-right:8px}
+.status{margin-top:6px!important;color:var(--ink-3)}
+.uses{margin-top:18px!important;color:var(--ink-3)}
+@media (max-width:900px){.case .l{display:flex;flex-wrap:wrap;gap:4px 18px}.status,.uses{margin-top:0!important}}
+.case h3{margin:0 0 16px;font-weight:500;font-size:clamp(1.55rem,2.7vw,2.3rem);line-height:1.12;letter-spacing:-.028em;max-width:21em;text-wrap:balance}
+.intro{margin:0 0 26px;max-width:40em;color:var(--ink-2)}
+.pts{list-style:none;margin:0;padding:0;max-width:46em}
+.pts li{padding:14px 0;border-top:1px solid var(--line);color:var(--ink-2)}
+.pts li:last-child{border-bottom:1px solid var(--line)}
+.pts b{font-weight:600;color:var(--ink)}
 
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
-@media (max-width:600px){.card{padding:20px}}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px}
-.head h3{margin:0;font-size:1.22rem}
-.when{font:500 13.5px var(--mono);color:var(--ink-3);white-space:nowrap}
-.org{margin:2px 0 0;color:var(--ink-2);font-weight:500}
-.ctx{margin:14px 0 0;color:var(--ink-2);font-size:15px;max-width:52em}
-.area{margin-top:24px;padding-top:22px;border-top:1px dashed var(--line)}
-.area-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 6px}
-.area-h h4{margin:0;font-size:1.02rem}
-.badge{font:600 12px/1.5 var(--mono);padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);white-space:nowrap}
-.pts{margin:0;padding:0;list-style:none}
-.pts li{position:relative;padding-left:20px;margin:9px 0;color:var(--ink-2)}
-.pts li::before{content:"";position:absolute;left:3px;top:.68em;width:6px;height:6px;border-radius:2px;background:var(--accent)}
-.pts b{color:var(--ink);font-weight:600}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
-.tags li{font:500 12.5px/1 var(--mono);padding:6px 9px;border-radius:7px;background:var(--chip);color:var(--ink-2)}
-.earlier{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-.earlier .card{padding:20px 22px}
-.earlier h3{margin:0;font-size:1.02rem}
-.earlier p{margin:6px 0 0;color:var(--ink-2);font-size:15px}
-@media (max-width:760px){.earlier{grid-template-columns:1fr}}
+.viz{margin:clamp(40px,5vw,60px) 0 0;padding-top:14px;border-top:1px solid var(--ink)}
+.viz-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 32px;margin-bottom:24px}
+.viz figcaption{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;max-width:36em}
+.viz figcaption .k{color:var(--acc-ink)}
+.viz figcaption .t{font-weight:600;line-height:1.35}
+.viz figcaption .note{grid-column:2;color:var(--ink-3);font-size:.875rem;line-height:1.45}
+.big{margin:0;font-weight:500;font-size:clamp(3rem,6.5vw,5.5rem);line-height:.85;letter-spacing:-.06em}
+.big span{color:var(--acc-ink)}
+.big small{display:block;margin-top:10px;font:400 .8125rem var(--mono);letter-spacing:0;color:var(--ink-3);text-align:right}
+.btn-s{display:inline-flex;align-items:center;gap:8px;font:500 .8125rem var(--mono);color:var(--ink);background:none;border:1px solid var(--line-2);border-radius:2px;padding:8px 12px;cursor:pointer;transition:border-color .15s}
+.btn-s:hover{border-color:var(--ink)}
+.btn-s svg{width:.7em;height:.7em}
+.viz-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 28px;margin-top:20px}
 
-.proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px}
-.proj+.proj{margin-top:20px}
-@media (max-width:860px){.proj{grid-template-columns:minmax(0,1fr);gap:22px}}
-.proj h3{margin:0;font-size:1.4rem;letter-spacing:-.01em}
-.sub{margin:2px 0 14px;color:var(--ink-3);font-weight:500}
-.proj .desc{margin:0 0 4px;color:var(--ink-2)}
-.go{display:inline-flex;align-items:center;gap:6px;font-weight:600;margin-top:18px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
-.stat{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--sunk)}
-.stat dt{font-size:13px;color:var(--ink-3);line-height:1.35}
-.stat dd{margin:2px 0 0;font-size:1.65rem;font-weight:650;letter-spacing:-.02em;line-height:1.2}
-.bench{margin:22px 0 0}
-.bench figcaption{font-size:14px;font-weight:600;margin:0 0 10px}
-.bench figcaption span{display:block;font-weight:400;color:var(--ink-3);font-size:12.5px}
-.bars{width:100%;border-collapse:collapse}
-.bars th{font:500 12.5px var(--mono);color:var(--ink-3);text-align:left;white-space:nowrap;padding:6px 12px 6px 0;width:1%}
-.bars td{padding:6px 0}
-.bars .row{display:flex;align-items:center;gap:8px}
-.bar{height:14px;width:calc((100% - 5.2rem) * var(--p));min-width:3px;background:var(--accent);border-radius:0 4px 4px 0;transition:filter .15s}
-.bars tr:hover .bar{filter:brightness(1.18)}
-.val{font:500 12.5px var(--mono);color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
-.loop{margin:22px 0 0}
-.loop figcaption{font-size:14px;font-weight:600;margin:0 0 10px}
-.loop ol{margin:0;padding:0;list-style:none;counter-reset:s;position:relative}
-.loop li{position:relative;counter-increment:s;padding:4px 0 4px 36px;font-size:14.5px;color:var(--ink-2)}
-.loop li::before{content:counter(s);position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:600 12px var(--mono);background:var(--surface);border:2px solid var(--accent);color:var(--accent-ink)}
-.loop li:not(:last-child)::after{content:"";position:absolute;left:11px;top:27px;bottom:-3px;border-left:2px solid var(--line)}
-.loop li.back::before{content:"↺";background:var(--accent);color:var(--on-accent)}
+.lane{display:grid;grid-template-columns:4rem minmax(0,1fr) 4.5rem;align-items:center;gap:14px;padding:7px 0}
+.lane .mono{color:var(--ink-3)}
+.lane output{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.track{position:relative;height:30px;background-image:linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:calc(100% * 100 / 941) 100%;border-right:1px solid var(--line)}
+.track i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--s));background:var(--ink-3)}
+.lane.after .track i{background:var(--acc)}
+.scale{display:grid;grid-template-columns:4rem minmax(0,1fr) 4.5rem;gap:14px;color:var(--ink-3)}
+.scale span:nth-child(2){display:flex;justify-content:space-between}
+.mini{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0}
+.mini div{display:flex;gap:10px}
+.mini dt{color:var(--ink-3)}
+.mini dd{margin:0}
 
-.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.skills .card{padding:20px 22px;box-shadow:none}
-.skills h3{margin:0;font-size:.98rem}
-.skills .tags{margin-top:10px}
-@media (max-width:700px){.skills{grid-template-columns:minmax(0,1fr)}}
+.cv{width:100%}
+.cv canvas{display:block}
+html:not(.js) .cv{display:none}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:20px 0 0}
+.legend div{padding:10px 14px 0 0;border-top:1px solid var(--line)}
+.legend dt{display:flex;align-items:center;gap:8px;color:var(--ink-3)}
+.legend dd{margin:2px 0 0;font-size:1.6rem;font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.sw{width:10px;height:10px;flex:none;background:var(--line)}
+.sw.m{background:var(--acc)}
+.sw.w{background:none;border:1px solid var(--ink-3)}
+@media (max-width:640px){.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-.edu{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px}
-@media (max-width:760px){.edu{grid-template-columns:minmax(0,1fr)}}
-.gpa{display:flex;align-items:baseline;gap:8px;margin:16px 0 0}
-.gpa b{font-size:2.2rem;font-weight:680;letter-spacing:-.02em;line-height:1}
-.gpa span{color:var(--ink-3)}
-.ach{margin:0;font-size:1.02rem}
+.band{margin-top:clamp(24px,3vw,40px);padding-top:clamp(72px,8.5vw,128px)}
+.band .proj:last-child{padding-bottom:clamp(64px,8vw,112px)}
+.band .sec-head{border-top-color:var(--ink)}
+.proj{padding:clamp(48px,6vw,88px) 0;border-top:1px solid var(--line)}
+.proj-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.proj-name{margin:0;font-weight:600;font-size:clamp(3.4rem,10vw,9rem);line-height:.86;letter-spacing:-.06em}
+.proj-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
+.proj-meta p{margin:0;color:var(--ink-3)}
+@media (max-width:700px){.proj-meta{align-items:flex-start;text-align:left}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 clamp(36px,5vw,56px);border-block:1px solid var(--line)}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px;padding:18px 16px 20px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats dd{margin:0;font-size:clamp(2rem,3.6vw,3.3rem);font-weight:500;line-height:1;letter-spacing:-.045em}
+.stats dd span{color:var(--acc-ink)}
+.stats dt{color:var(--ink-3)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+.proj-body{row-gap:8px}
+.txt{grid-column:1/span 5}
+.fig{grid-column:7/-1}
+.fig .viz{margin-top:0}
+@media (max-width:1000px){.txt,.fig{grid-column:1/-1}.fig .viz{margin-top:44px}}
+.txt .pts{max-width:none}
 
-.contact{margin:72px 0 0;padding:44px clamp(18px,4vw,28px);text-align:center;border-radius:20px;background:var(--accent-soft);border:1px solid var(--line)}
-.contact h2{margin-bottom:10px}
-.contact p{margin:0 auto 24px;max-width:34em;color:var(--ink-2)}
-.contact .actions{justify-content:center}
+.grp{margin:22px 0 6px;color:var(--ink-3)}
+.grp:first-of-type{margin-top:0}
+.bar-list{list-style:none;margin:0;padding:0}
+.bar-list li{display:grid;grid-template-columns:7.2rem minmax(0,1fr) 6.2rem;align-items:center;gap:14px;padding:6px 0}
+.bar-list .mono{color:var(--ink-3)}
+.bar-list .v{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.bar{position:relative;height:22px}
+.bar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(var(--v));background:var(--ink-3)}
+.bar-list li.hi .bar i{background:var(--acc)}
+@media (max-width:520px){.bar-list li{grid-template-columns:5.6rem minmax(0,1fr) 5.4rem;gap:10px}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink-3);font-size:14px}
-.oauth{max-width:46em}
-.oauth h2{font-size:.95rem;letter-spacing:0;color:var(--ink-2);margin:0 0 6px;font-weight:650}
-.oauth p{margin:4px 0}
-.copy{margin:20px 0 0}
+.loglines{list-style:none;margin:0;padding:0;font-size:.8125rem}
+.loglines li{display:grid;grid-template-columns:2.2em 4.6em minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.loglines li:last-child{border-bottom:1px solid var(--line)}
+.loglines li>span:first-child{color:var(--ink-3)}
+.loglines li>span:nth-child(2){color:var(--ink-2)}
+.loglines .bad{color:var(--acc-ink);font-weight:500}
+.loglines .ok{color:var(--ink);font-weight:500}
+
+.stack{row-gap:0}
+.stack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gut);margin:0}
+.stack-grid div{padding:16px 0 26px;border-top:1px solid var(--line)}
+.stack-grid dt{margin-bottom:8px;font:500 .8125rem var(--mono);color:var(--ink-3)}
+.stack-grid dd{margin:0;font-size:1.0625rem;line-height:1.55}
+@media (max-width:1100px){.stack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.stack-grid{grid-template-columns:minmax(0,1fr)}}
+
+.ledger{list-style:none;margin:0;padding:0}
+.ledger li{padding:20px 0;border-top:1px solid var(--line);row-gap:6px}
+.ledger li:last-child{border-bottom:1px solid var(--line)}
+.ledger .when{grid-column:1/span 3;color:var(--ink-3);padding-top:3px}
+.ledger .body{grid-column:4/-1}
+.ledger h3{margin:0;font-size:1.125rem;font-weight:600;letter-spacing:-.01em;line-height:1.35}
+.ledger h3 span{font-weight:400;color:var(--ink-2)}
+.ledger p{margin:4px 0 0;max-width:44em;color:var(--ink-2)}
+@media (max-width:900px){.ledger .when,.ledger .body{grid-column:1/-1}}
+
+.contact{padding-bottom:clamp(80px,10vw,150px)}
+.mail-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 24px}
+.mail{font-weight:500;font-size:clamp(1.1rem,3.3vw,3rem);line-height:1.1;letter-spacing:-.035em;text-decoration:none;border-bottom:2px solid var(--acc);transition:color .15s}
+@media (max-width:900px){.mail{font-size:5.4vw}}
+.contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:36px}
+.contact .where{margin:28px 0 0;color:var(--ink-3)}
+
+footer{border-top:1px solid var(--ink);padding:28px 0 44px;color:var(--ink-3);font-size:.9375rem}
+.foot{row-gap:32px}
+.oauth{grid-column:1/span 6}
+.colo{grid-column:8/-1}
+@media (max-width:900px){.oauth,.colo{grid-column:1/-1}}
+footer h2{margin:0 0 8px;font:500 .8125rem var(--mono);color:var(--ink)}
+footer p{margin:4px 0;max-width:42em}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font:400 .8125rem var(--mono)}
+.base a{text-decoration:none}
+
+.anim .name,.anim .hero .fade{visibility:hidden}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
-  <symbol id="i-gh" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
-  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
-  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-  <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+  <symbol id="i-ne" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></symbol>
+  <symbol id="i-dn" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M8 13.5v-10M3.5 7.5 8 3l4.5 4.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></symbol>
 </svg>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Devansh Choudhary, back to top"><span class="mark" aria-hidden="true">DC</span>Devansh Choudhary</a>
+    <a class="brand" href="#top">Devansh Choudhary</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
+      <a href="#work"><span>01</span>Work</a>
+      <a href="#projects"><span>02</span>Projects</a>
+      <a href="#stack"><span>03</span>Stack</a>
+      <a href="#background"><span>04</span>Background</a>
+      <a href="#contact"><span>05</span>Contact</a>
     </nav>
-    <a class="btn" href="Devansh_Choudhary_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="res" href="Devansh_Choudhary_Resume.pdf" target="_blank" rel="noopener">Resume <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
   </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
 </header>
 
-<main id="main" class="wrap">
-  <div class="hero" id="top">
-    <p class="eyebrow">Software Engineer · Backend and AI features</p>
-    <h1>Devansh Choudhary</h1>
-    <p class="lead">I build backend systems and AI features in C#, ASP.NET&nbsp;Core, SQL&nbsp;Server and Python (FastAPI, Flask), with React and TypeScript from an internship and projects.</p>
-    <p class="where">
-      <span><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Pune, India · Open to relocation</span>
-      <span><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg>IIT (BHU) Varanasi</span>
-    </p>
-    <div class="actions">
-      <a class="btn primary" href="Devansh_Choudhary_Resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-dl"/></svg>Download resume (PDF)</a>
-      <a class="btn" href="https://github.com/Devansh-1007" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/devansh-choudhary1007" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a>
-      <a class="btn" href="mailto:choudhary.devansh1007@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
-    </div>
-
-    <dl class="glance">
-      <div><dt>Now</dt><dd>Software Development Engineer II, Sciforn Solutions (joined Aug 2025)</dd></div>
-      <div><dt>Core stack</dt><dd>C#, ASP.NET Core, SQL Server, Dapper, Python/FastAPI, React</dd></div>
-      <div><dt>Built</dt><dd>Reconciliation and bank sandbox connectors, an Ask AI integration, resume-screening APIs</dd></div>
-      <div><dt>Education</dt><dd>B.Tech, IIT (BHU) Varanasi, GPA 9.23/10</dd></div>
-    </dl>
-  </div>
-
-  <section id="about" aria-labelledby="about-h">
-    <h2 id="about-h">About</h2>
-    <div class="prose">
-      <p>I'm a Software Development Engineer II at <b>Sciforn Solutions</b> in Pune, a B2B product company building fintech and HR-tech platforms. I've worked as a core developer on a <b>multi-tenant payments platform</b> at demo stage, shipped the first integration of a lending platform's <b>Ask AI</b>, now used daily, and wrote <b>FastAPI endpoints</b> for resume screening.</p>
-      <p>On my own time I built <b>loglet</b>, a Kafka-style message broker in plain Java, and <b>CertifyAI</b>, a multi-tenant certificate SaaS with an LLM agent and an eval harness in CI. I studied Chemical Engineering at IIT (BHU) Varanasi and have solved 500+ data structures and algorithms problems.</p>
+<main id="main" tabindex="-1">
+  <section class="hero wrap" id="top" aria-label="Introduction">
+    <p class="meta mono fade"><span><b>Software engineer</b> · backend, payments, AI features</span><span>Pune, India<span id="clock-wrap" hidden> · <time id="clock"></time> IST</span></span></p>
+    <h1 class="name"><span class="w">Devansh</span> <span class="w w2">Choudhary</span></h1>
+    <div class="hero-grid">
+      <div class="lead">
+        <p class="lede fade">I build backend systems in C# and SQL&nbsp;Server, mostly <em>payments, bank connectors and reconciliation</em>, plus the Python services behind AI features.</p>
+        <div class="cta fade">
+          <a class="btn" href="Devansh_Choudhary_Resume.pdf" download>Download resume <span class="mono">PDF</span><svg class="i" aria-hidden="true"><use href="#i-dn"/></svg></a>
+          <a class="tl" href="https://github.com/Devansh-1007" target="_blank" rel="noopener">GitHub <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+          <a class="tl" href="https://www.linkedin.com/in/devansh-choudhary1007" target="_blank" rel="noopener">LinkedIn <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+          <a class="tl" href="mailto:choudhary.devansh1007@gmail.com">Email</a>
+        </div>
+      </div>
+      <dl class="facts mono fade">
+        <div><dt>Now</dt><dd>Software Development Engineer II, Sciforn Solutions</dd></div>
+        <div><dt>Since</dt><dd>Aug 2025, first as Full Stack Software Engineer</dd></div>
+        <div><dt>Stack</dt><dd>C#, ASP.NET Core, SQL Server, Python, React</dd></div>
+        <div><dt>Degree</dt><dd>B.Tech, IIT (BHU) Varanasi, 9.23/10</dd></div>
+        <div><dt>Based</dt><dd>Pune, open to relocation</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="experience" aria-labelledby="exp-h">
-    <h2 id="exp-h">Experience</h2>
-    <article class="card">
-      <div class="head">
-        <h3>Software Development Engineer II</h3>
-        <span class="when">Nov 2026 – Present · Full Stack Software Engineer Aug 2025 – Oct 2026</span>
-      </div>
-      <p class="org">Sciforn Solutions Pvt. Ltd. · Pune, India</p>
-      <p class="ctx">B2B product company building fintech and HR-tech platforms (payments, lending, fund administration, ATS and payroll), each deployed as a dedicated instance per client. Agile sprints, code review of GitLab merge requests, and proofs of concept for 2 prospective clients.</p>
+  <section class="sec wrap" id="work" aria-labelledby="work-h">
+    <header class="sec-head grid">
+      <p class="idx mono l"><b>01</b>Work</p>
+      <h2 id="work-h">At Sciforn I work on payments, lending, HR and AI products.</h2>
+    </header>
 
-      <div class="area">
-        <div class="area-h"><h4>Payments platform</h4><span class="badge">core developer · demo stage</span></div>
-        <ul class="pts">
-          <li><b>Performance:</b> cut dashboard data loads about 30x in local benchmarks (941 to 30 ms at 50,000 payments) using SQL aggregates.</li>
-          <li><b>Bank connectors:</b> three sandbox connectors that save payments before sending and query timed-out ones instead of resending.</li>
-          <li><b>Reconciliation:</b> a matcher for five statement formats that auto-matched 8,900 of 10,000 synthetic lines in about 2 seconds, none wrong.</li>
-          <li><b>Safe retries:</b> hardened idempotency so the key commits in the payment's transaction, and built the partner API's sliding-window rate limiter.</li>
-          <li><b>Controls:</b> SQL triggers that freeze key fields of approved payments, second-person approval for control changes, and OpenPGP file encryption.</li>
+    <div class="org grid">
+      <div class="l"><p class="when mono">Aug 2025 – now<br>Pune, India</p></div>
+      <div class="r">
+        <h3>Sciforn Solutions</h3>
+        <ul class="titles">
+          <li><span>Software Development Engineer II</span><span class="mono">Nov 2026 – now</span></li>
+          <li><span>Full Stack Software Engineer</span><span class="mono">Aug 2025 – Oct 2026</span></li>
         </ul>
-        <ul class="tags" aria-label="Payments platform stack"><li>C#</li><li>ASP.NET Core</li><li>Blazor Server</li><li>Dapper</li><li>SQL Server</li></ul>
+        <p class="ctx">A B2B product company building fintech and HR-tech platforms, each deployed as a dedicated instance per client. I led a team of 4 developers, mentored 2 interns, built proofs of concept for 2 prospective clients, and review merge requests on GitLab.</p>
       </div>
-
-      <div class="area">
-        <div class="area-h"><h4>AI service</h4><span class="badge">live in production</span></div>
-        <ul class="pts">
-          <li>Shipped the first C# integration for a lending platform's Ask AI, a feature its clients now use daily.</li>
-          <li>Built FastAPI endpoints for resume parsing, LLM match scoring and vector search; separately fixed retrieval, OCR routing and duplicate model loading in shared RAG code.</li>
-        </ul>
-        <ul class="tags" aria-label="AI service stack"><li>Python</li><li>FastAPI</li><li>ChromaDB</li><li>sentence-transformers</li></ul>
-      </div>
-
-      <div class="area">
-        <div class="area-h"><h4>HR-tech, lending and fund platforms</h4></div>
-        <ul class="pts">
-          <li><b>Trade compliance:</b> extended an ERP's sanctions screening to shipping parties, carriers and vessels, and added an internal denied-party list.</li>
-          <li>Built core ATS features and reports, and co-built a German and Swiss payroll engine.</li>
-          <li>Features on the lending and fund-administration platforms: loan review screens and LTV calculations, commercial underwriting cash-flow screens, and expense management.</li>
-        </ul>
-        <ul class="tags" aria-label="Platform stack"><li>C#</li><li>Blazor</li><li>Dapper</li><li>SQL Server</li></ul>
-      </div>
-    </article>
-
-    <div class="earlier">
-      <article class="card">
-        <div class="head"><h3>Frontend Developer Intern</h3><span class="when">May – Jul 2024</span></div>
-        <p class="org">The Indegenous · Remote</p>
-        <p>Built a reusable React and TypeScript component library and content-editing workflows with i18n and PDF/Word export.</p>
-      </article>
-      <article class="card">
-        <div class="head"><h3>Tech Intern</h3><span class="when">May – Jun 2023</span></div>
-        <p class="org">Finertia Technologies Pvt. Ltd. · New Delhi (Remote)</p>
-        <p>Built Swagger-documented REST APIs (Flask, MySQL) for an identification-services portal with AES-256-protected access tokens; used AWS S3 for storage and retrieval, cutting processing time by 60%.</p>
-      </article>
     </div>
-  </section>
 
-  <section id="projects" aria-labelledby="proj-h">
-    <h2 id="proj-h">Projects</h2>
-
-    <article class="card proj">
-      <div>
-        <h3>loglet</h3>
-        <p class="sub">Kafka-style message broker in dependency-free Java</p>
-        <ul class="pts">
-          <li>Durable, log-structured broker: segmented append-only logs, a sparse offset index and a single-threaded NIO event loop.</li>
-          <li>Per-record CRC32C checks on recovery truncate torn writes after a crash.</li>
-          <li>Disk format is the wire format, so fetches are served from the page cache with zero-copy <code>transferTo</code>.</li>
-          <li>Topics with partitions, consumer offsets committed to an internal log, at-least-once delivery, and configurable fsync policies.</li>
-        </ul>
-        <ul class="tags" aria-label="loglet stack"><li>Java</li><li>NIO</li><li>zero-copy I/O</li><li>CRC32C</li><li>GitHub Actions</li></ul>
-        <a class="go" href="https://github.com/Devansh-1007/loglet" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-gh"/></svg>github.com/Devansh-1007/loglet</a>
+    <article class="case grid" aria-labelledby="c1">
+      <div class="l">
+        <p class="lab"><b>A</b>Payments platform</p>
+        <p class="status mono">core developer · demo stage</p>
+        <p class="uses mono">C#, ASP.NET Core, Blazor Server, Dapper, SQL Server</p>
       </div>
-      <div>
-        <dl class="stats">
-          <div class="stat"><dt>Produce, records/s</dt><dd>720K</dd></div>
-          <div class="stat"><dt>Consume, records/s</dt><dd>1.01M</dd></div>
-          <div class="stat"><dt>Gain from batching</dt><dd>85×</dd></div>
-          <div class="stat"><dt>Tests, incl. crash recovery</dt><dd>21</dd></div>
-        </dl>
-        <figure class="bench">
-          <figcaption>Produce throughput by batch size<span>records per second, from the loglet README benchmark</span></figcaption>
-          <table class="bars">
-            <tr title="Batch size 1: 8,455 records/s"><th scope="row">batch 1</th><td><div class="row"><span class="bar" style="--p:.0117"></span><span class="val">8,455</span></div></td></tr>
-            <tr title="Batch size 100: 339,987 records/s"><th scope="row">batch 100</th><td><div class="row"><span class="bar" style="--p:.4724"></span><span class="val">339,987</span></div></td></tr>
-            <tr title="Batch size 500: 719,726 records/s"><th scope="row">batch 500</th><td><div class="row"><span class="bar" style="--p:1"></span><span class="val">719,726</span></div></td></tr>
-          </table>
+      <div class="r">
+        <h3 id="c1">A payments platform built so it never pays twice.</h3>
+        <p class="intro">A multi-tenant payments codebase that talks to bank sandboxes. Colleagues designed the system and schema; I built the parts below.</p>
+        <ul class="pts">
+          <li><b>Bank connectors.</b> Three sandbox connectors, including Open Banking, save each payment with an idempotency key before sending it. After a timeout they ask the bank what happened instead of sending again.</li>
+          <li><b>Reconciliation.</b> A statement matcher fed by SWIFT MT940/MT942 and ISO 20022 camt parsers (figure 2).</li>
+          <li><b>Controls.</b> SQL Server triggers lock approved payments against edits, control changes need a second person's approval with TOTP step-up, and bank files are signed and encrypted with OpenPGP.</li>
+          <li><b>Plumbing.</b> 8 of the platform's 16 background services (dispatch, bank sync, status polling), the partner API's sliding-window rate limiter, and pain.001, MT103/MT202 and Fedwire file writers.</li>
+        </ul>
+
+        <figure class="viz race" id="race" data-max="941">
+          <div class="viz-top">
+            <figcaption><span class="k mono">fig. 1</span><span class="t">Dashboard data load at 50,000 payments</span><span class="note">Row-by-row loading replaced with set-based SQL aggregates. Local benchmark on synthetic data; the time is the data load, not the page render.</span></figcaption>
+            <p class="big">30<span>×</span><small>faster</small></p>
+          </div>
+          <div class="lane"><span class="mono">before</span><span class="track"><i style="--s:1"></i></span><output class="mono">941 ms</output></div>
+          <div class="lane after"><span class="mono">after</span><span class="track"><i style="--s:.0319"></i></span><output class="mono">30 ms</output></div>
+          <div class="scale mono" aria-hidden="true"><span></span><span><span>0</span><span>each tick = 100 ms</span></span><span></span></div>
+          <div class="viz-foot">
+            <button class="btn-s" type="button" data-play="race"><svg aria-hidden="true"><use href="#i-play"/></svg>Replay at real speed</button>
+            <dl class="mini mono">
+              <div><dt>at 10,000 payments</dt><dd>174 → 6 ms</dd></div>
+              <div><dt>memory per refresh</dt><dd>149 → 0.08 MB</dd></div>
+            </dl>
+          </div>
+        </figure>
+
+        <figure class="viz recon" id="recon">
+          <div class="viz-top">
+            <figcaption><span class="k mono">fig. 2</span><span class="t">10,000 statement lines matched against 10,000 payments</span><span class="note">One square per line. Synthetic benchmark; the replay runs for the matcher's real time of about 2 seconds, without parsing or database.</span></figcaption>
+            <button class="btn-s" type="button" data-play="recon"><svg aria-hidden="true"><use href="#i-play"/></svg>Replay</button>
+          </div>
+          <div class="cv"><canvas role="img" aria-label="Grid of 10,000 squares: 8,900 auto-matched, 1,100 not auto-matched."></canvas></div>
+          <dl class="legend mono">
+            <div><dt><i class="sw m"></i>auto-matched</dt><dd data-matched>8,900</dd></div>
+            <div><dt><i class="sw"></i>not auto-matched</dt><dd>1,100</dd></div>
+            <div><dt><i class="sw w"></i>wrong matches</dt><dd>0</dd></div>
+            <div><dt>matcher time</dt><dd data-secs>≈ 2.0 s</dd></div>
+          </dl>
         </figure>
       </div>
     </article>
 
-    <article class="card proj">
-      <div>
-        <h3>CertifyAI</h3>
-        <p class="sub">Multi-tenant certificate SaaS, live</p>
-        <ul class="pts">
-          <li>An LLM agent designs certificate templates from natural language using schema-constrained tool calling; each draft is validated and test-rendered, with errors fed back to the agent.</li>
-          <li>A 30-prompt eval harness (4 checks per prompt) runs in GitHub Actions CI.</li>
-          <li>Bulk issuance from CSV/Excel with fuzzy duplicate checks and a review-then-approve step.</li>
-          <li>HMAC-signed QR verification, org-scoped JWT and Google OAuth, files on Cloudflare R2; deployed on Render, Vercel and Aiven.</li>
-        </ul>
-        <ul class="tags" aria-label="CertifyAI stack"><li>React</li><li>Flask</li><li>MySQL</li><li>LLM APIs</li><li>GitHub Actions</li></ul>
-        <a class="go" href="https://certifyai-app.vercel.app" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg>certifyai-app.vercel.app</a>
+    <article class="case grid" aria-labelledby="c2">
+      <div class="l">
+        <p class="lab"><b>B</b>AI services</p>
+        <p class="status mono">live in production</p>
+        <p class="uses mono">C#, Python, FastAPI, ChromaDB, sentence-transformers</p>
       </div>
-      <div>
-        <dl class="stats">
-          <div class="stat"><dt>pytest tests</dt><dd>91</dd></div>
-          <div class="stat"><dt>Eval prompts</dt><dd>30</dd></div>
-          <div class="stat"><dt>Checks per prompt</dt><dd>4</dd></div>
-          <div class="stat"><dt>Rows per bulk upload (max)</dt><dd>2,000</dd></div>
-        </dl>
-        <figure class="loop">
-          <figcaption>How the template agent works</figcaption>
-          <ol>
-            <li>A user describes the certificate in plain language</li>
-            <li>The agent drafts a template through a schema-constrained tool call</li>
-            <li>The draft is validated against the schema</li>
-            <li>The draft is test-rendered</li>
-            <li class="back">Any errors go back to the agent for the next attempt</li>
-          </ol>
-        </figure>
+      <div class="r">
+        <h3 id="c2">The first integration of a lending platform's Ask AI, now used daily by its clients.</h3>
+        <ul class="pts">
+          <li><b>Ask AI.</b> Shipped the first C# integration of the platform's natural-language reports, and built the per-request, tenant-aware SQL executor behind its NL-to-SQL feature.</li>
+          <li><b>Hiring AI.</b> Primary author of an applicant tracking system's FastAPI backend: résumé parsing, LLM fit scores on 5 weighted dimensions, and semantic search in ChromaDB.</li>
+          <li><b>Document extraction.</b> Worked on the RAG pipeline (self-hosted Qwen LLM) that cut manual document data entry from 2–3 hours to under 3 minutes: fixed retrieval and OCR routing, and removed an embedding model duplicated across 2 workers (18.8 GB).</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="case grid" aria-labelledby="c3">
+      <div class="l">
+        <p class="lab"><b>C</b>Other platforms</p>
+        <p class="status mono">ERP, HR, lending, funds</p>
+        <p class="uses mono">C#, Blazor, Dapper, SQL Server</p>
+      </div>
+      <div class="r">
+        <h3 id="c3">Compliance, payroll, lending and fund features, end to end.</h3>
+        <ul class="pts">
+          <li><b>Trade compliance, since Nov 2026.</b> Orders to sanctioned parties are now held automatically across ship-to parties, carriers and vessels, checked against a dated embargo list and an internal denied-party list. Concurrent export checks serialise on a database lock, and a release needs a second approver.</li>
+          <li><b>Hiring and payroll.</b> Top author of the applicant tracking system (pipeline, offers, interviews, bulk résumé import through a queue). Co-built a German and Swiss payroll engine: wage tax from the published formula, source tax by canton, bilingual payslips.</li>
+          <li><b>Lending and funds.</b> Loan review and capital-stack screens with LTV calculations, quarterly cash-flow screens for commercial underwriting, and expense management.</li>
+          <li><b>E-mail.</b> Co-built a central e-mail dispatch service: in-process queues with controlled concurrency, retries, structured logging and rate limiting in front of Azure Communication Services.</li>
+        </ul>
       </div>
     </article>
   </section>
 
-  <section id="skills" aria-labelledby="skills-h">
-    <h2 id="skills-h">Skills</h2>
-    <div class="skills">
-      <div class="card"><h3>Languages</h3><ul class="tags"><li>C#</li><li>Python</li><li>Java</li><li>SQL</li><li>JavaScript</li><li>TypeScript</li><li>C++</li></ul></div>
-      <div class="card"><h3>Backend</h3><ul class="tags"><li>.NET</li><li>ASP.NET Core Web API</li><li>REST APIs</li><li>Dapper</li><li>LINQ</li><li>FastAPI</li><li>Flask</li><li>Node.js</li><li>Swagger/OpenAPI</li></ul></div>
-      <div class="card"><h3>Databases</h3><ul class="tags"><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>ChromaDB (vector)</li><li>schema design</li><li>versioned SQL migrations</li></ul></div>
-      <div class="card"><h3>Security and auth</h3><ul class="tags"><li>OAuth 2.0</li><li>JWT</li><li>RBAC</li><li>OpenPGP</li><li>AES-256</li><li>HMAC signing</li></ul></div>
-      <div class="card"><h3>Testing and delivery</h3><ul class="tags"><li>pytest</li><li>xUnit</li><li>database integration tests</li><li>CI/CD (GitHub Actions)</li><li>Docker</li><li>Git</li><li>GitLab</li><li>Render</li><li>Vercel</li></ul></div>
-      <div class="card"><h3>Frontend</h3><ul class="tags"><li>React</li><li>TypeScript</li><li>Next.js</li><li>Blazor Server</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li></ul></div>
-      <div class="card"><h3>Payments</h3><ul class="tags"><li>ISO 20022</li><li>SWIFT MT940/MT942</li><li>Open Banking APIs</li><li>reconciliation</li><li>idempotent APIs</li></ul></div>
-      <div class="card"><h3>AI</h3><ul class="tags"><li>LLM agents</li><li>tool calling</li><li>RAG</li><li>embeddings</li><li>vector search</li><li>evals</li><li>Claude Code</li></ul></div>
+  <section class="band" id="projects" aria-labelledby="proj-h">
+    <div class="wrap">
+      <header class="sec-head grid">
+        <p class="idx mono l"><b>02</b>Projects</p>
+        <h2 id="proj-h">On my own time: a message broker and a certificate SaaS.</h2>
+      </header>
+
+      <article class="proj" aria-labelledby="p1">
+        <div class="proj-head">
+          <h3 class="proj-name" id="p1">loglet</h3>
+          <div class="proj-meta">
+            <p class="mono">Kafka-style message broker · Java 21, no dependencies</p>
+            <a class="tl" href="https://github.com/Devansh-1007/loglet" target="_blank" rel="noopener">github.com/Devansh-1007/loglet <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+            <p class="mono" data-repo="Devansh-1007/loglet" hidden></p>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt class="mono">records/s produced, batch 500</dt><dd>1.79<span>M</span></dd></div>
+          <div><dt class="mono">records/s consumed, 902 MB/s</dt><dd>7.39<span>M</span></dd></div>
+          <div><dt class="mono">faster fsync-acked produce</dt><dd>4.1<span>×</span></dd></div>
+          <div><dt class="mono">startup on 1.5 GB, was 885 ms</dt><dd>60<span>ms</span></dd></div>
+        </dl>
+        <div class="proj-body grid">
+          <div class="txt">
+            <ul class="pts">
+              <li>A segmented append-only log with a sparse offset index, served by one NIO event loop. The disk format is the wire format, so fetches go from page cache to socket with zero-copy <code>transferTo</code>.</li>
+              <li>Every record carries a CRC32C. Recovery truncates torn writes, and a 12-byte recovery point means startup checks only what was written since the last fsync.</li>
+              <li>Group commit: one flusher thread owns every fsync and partitions sync in parallel, so the event loop never waits on the disk.</li>
+              <li>59 tests with no mocks, including a <code>kill -9</code> crash test; CI on JDK 21 and 25.</li>
+            </ul>
+          </div>
+          <div class="fig">
+            <figure class="viz">
+              <div class="viz-top">
+                <figcaption><span class="k mono">fig. 3</span><span class="t">Throughput, records per second</span><span class="note">From the loglet README: Ubuntu 26.04, ext4 on NVMe, i5-11300H, JDK 21, 128-byte records over loopback.</span></figcaption>
+              </div>
+              <p class="grp mono">Produce, by batch size</p>
+              <ul class="bar-list">
+                <li style="--v:.0311"><span class="mono">batch 1</span><span class="bar"><i></i></span><span class="mono v">55,832</span></li>
+                <li style="--v:.7147"><span class="mono">batch 100</span><span class="bar"><i></i></span><span class="mono v">1,281,636</span></li>
+                <li class="hi" style="--v:1"><span class="mono">batch 500</span><span class="bar"><i></i></span><span class="mono v">1,793,287</span></li>
+                <li style="--v:.1442"><span class="mono">500, fsynced</span><span class="bar"><i></i></span><span class="mono v">258,570</span></li>
+              </ul>
+              <p class="grp mono">fsync-acked produce, 8 producers, before and after group commit</p>
+              <ul class="bar-list">
+                <li style="--v:.2437"><span class="mono">v0.1</span><span class="bar"><i></i></span><span class="mono v">34,050</span></li>
+                <li class="hi" style="--v:1"><span class="mono">v0.2</span><span class="bar"><i></i></span><span class="mono v">139,709</span></li>
+              </ul>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj" aria-labelledby="p2">
+        <div class="proj-head">
+          <h3 class="proj-name" id="p2">CertifyAI</h3>
+          <div class="proj-meta">
+            <p class="mono">Multi-tenant certificate SaaS · React, Flask, MySQL, LLM APIs</p>
+            <a class="tl" href="https://certifyai-app.vercel.app" target="_blank" rel="noopener">certifyai-app.vercel.app <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+            <a class="tl" href="https://github.com/Devansh-1007/certifyai" target="_blank" rel="noopener">github.com/Devansh-1007/certifyai <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+            <p class="mono" data-repo="Devansh-1007/certifyai" hidden></p>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt class="mono">pytest tests</dt><dd>91</dd></div>
+          <div><dt class="mono">eval prompts in CI</dt><dd>30</dd></div>
+          <div><dt class="mono">checks per prompt</dt><dd>4</dd></div>
+          <div><dt class="mono">rows per bulk upload</dt><dd>2,000</dd></div>
+        </dl>
+        <div class="proj-body grid">
+          <div class="txt">
+            <ul class="pts">
+              <li>An LLM agent designs certificate templates from a plain-language prompt through schema-constrained tool calls. Every draft is validated and test-rendered, and errors go back to the agent.</li>
+              <li>A 30-prompt eval harness, 4 checks per prompt, gates CI in GitHub Actions against a mock model.</li>
+              <li>Bulk issuance from CSV or Excel with fuzzy duplicate checks and a review-then-approve step.</li>
+              <li>HMAC-signed QR verification, org-scoped JWT and Google OAuth, files on Cloudflare R2. Runs on Render, Vercel and Aiven.</li>
+            </ul>
+          </div>
+          <div class="fig">
+            <figure class="viz">
+              <div class="viz-top">
+                <figcaption><span class="k mono">fig. 4</span><span class="t">One template request through the agent loop</span><span class="note">An illustration of the steps, not a recorded run.</span></figcaption>
+              </div>
+              <ol class="loglines mono">
+                <li><span>01</span><span>prompt</span><span>"Certificate of completion for a six-week course"</span></li>
+                <li><span>02</span><span>agent</span><span>draft_template(…), a schema-constrained tool call</span></li>
+                <li><span>03</span><span>check</span><span>schema <span class="bad">fail</span>, error returned to the agent</span></li>
+                <li><span>04</span><span>agent</span><span>draft_template(…), second attempt</span></li>
+                <li><span>05</span><span>check</span><span>schema <span class="ok">ok</span></span></li>
+                <li><span>06</span><span>check</span><span>render <span class="ok">ok</span></span></li>
+                <li><span>07</span><span>check</span><span>layout <span class="ok">ok</span></span></li>
+                <li><span>08</span><span>saved</span><span>template ready for issuance</span></li>
+              </ol>
+            </figure>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="education" aria-labelledby="edu-h">
-    <h2 id="edu-h">Education</h2>
-    <div class="edu">
-      <article class="card">
-        <div class="head"><h3>Indian Institute of Technology (BHU) Varanasi</h3><span class="when">Dec 2021 – May 2025</span></div>
-        <p class="org">B.Tech, Chemical Engineering</p>
-        <p class="gpa"><b>9.23</b><span>/ 10 GPA</span></p>
-      </article>
-      <article class="card">
-        <h3 class="ach">Achievements</h3>
-        <ul class="pts">
-          <li>JEE Advanced 2021, All India Rank 7321</li>
-          <li>Technical Lead, 15-member SoChem Informatics Team, IIT BHU (2023–24)</li>
-          <li>500+ DSA problems on LeetCode, Codeforces and CodeChef</li>
-        </ul>
-      </article>
+  <section class="sec wrap" id="stack" aria-labelledby="stack-h">
+    <header class="sec-head grid">
+      <p class="idx mono l"><b>03</b>Stack</p>
+      <h2 id="stack-h">What I use, grouped by where I used it.</h2>
+    </header>
+    <div class="stack grid">
+      <dl class="stack-grid r">
+        <div><dt>At work, daily</dt><dd>C#, ASP.NET Core, Blazor Server, Dapper, LINQ, SQL Server, xUnit</dd></div>
+        <div><dt>AI services</dt><dd>Python, FastAPI, ChromaDB, sentence-transformers, LLM tool calling, RAG, evals</dd></div>
+        <div><dt>Payments</dt><dd>ISO 20022 (pain.001, camt), SWIFT MT940/MT942 and MT103/MT202, Fedwire, Open Banking, OpenPGP</dd></div>
+        <div><dt>Systems</dt><dd>Java 21, NIO, zero-copy I/O, fsync and crash recovery, group commit</dd></div>
+        <div><dt>Frontend</dt><dd>React, TypeScript, Next.js, Blazor, Tailwind CSS</dd></div>
+        <div><dt>Tooling</dt><dd>Git, GitLab, GitHub Actions, Docker, Render, Vercel, Cloudflare R2, Claude Code</dd></div>
+      </dl>
     </div>
   </section>
 
-  <div class="contact">
-    <h2>Get in touch</h2>
-    <p>Reach me at <a href="mailto:choudhary.devansh1007@gmail.com">choudhary.devansh1007@gmail.com</a> or on LinkedIn. The resume PDF has the full details.</p>
-    <div class="actions">
-      <a class="btn primary" href="mailto:choudhary.devansh1007@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/devansh-choudhary1007" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a>
-      <a class="btn" href="Devansh_Choudhary_Resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-dl"/></svg>Resume</a>
+  <section class="sec wrap" id="background" aria-labelledby="bg-h">
+    <header class="sec-head grid">
+      <p class="idx mono l"><b>04</b>Background</p>
+      <h2 id="bg-h">Before Sciforn: two internships and IIT (BHU).</h2>
+    </header>
+    <ol class="ledger">
+      <li class="grid"><span class="when mono">May – Jul 2024</span><div class="body"><h3>Frontend Developer Intern <span>· The Indegenous, remote</span></h3><p>Built a reusable React and TypeScript component library and content-editing workflows with i18n and PDF/Word export.</p></div></li>
+      <li class="grid"><span class="when mono">May – Jun 2023</span><div class="body"><h3>Tech Intern <span>· Finertia Technologies, New Delhi (remote)</span></h3><p>Built Swagger-documented REST APIs in Python, Flask and MySQL with AES-256-protected tokens; moving storage to AWS S3 cut processing time by 60%.</p></div></li>
+      <li class="grid"><span class="when mono">Dec 2021 – May 2025</span><div class="body"><h3>B.Tech, Chemical Engineering <span>· IIT (BHU) Varanasi</span></h3><p>GPA 9.23 out of 10.</p></div></li>
+      <li class="grid"><span class="when mono">2023 – 24</span><div class="body"><h3>Technical Lead <span>· SoChem Informatics Team, IIT (BHU)</span></h3><p>Led 15 members across event infrastructure and website deployment.</p></div></li>
+      <li class="grid"><span class="when mono">2021</span><div class="body"><h3>JEE Advanced <span>· All India Rank 7321</span></h3></div></li>
+      <li class="grid"><span class="when mono">ongoing</span><div class="body"><h3>500+ algorithm problems <span>· LeetCode, Codeforces, CodeChef</span></h3></div></li>
+    </ol>
+  </section>
+
+  <section class="sec wrap contact" id="contact" aria-labelledby="contact-h">
+    <header class="sec-head grid">
+      <p class="idx mono l"><b>05</b>Contact</p>
+      <h2 id="contact-h">Write to me.</h2>
+    </header>
+    <div class="grid">
+      <div class="r">
+        <div class="mail-row">
+          <a class="mail" href="mailto:choudhary.devansh1007@gmail.com">choudhary.devansh1007<wbr>@gmail.com</a>
+          <button class="btn-s" type="button" data-copy="choudhary.devansh1007@gmail.com">Copy</button>
+          <span class="sr" role="status" id="copy-status"></span>
+        </div>
+        <div class="contact-row">
+          <a class="tl" href="https://www.linkedin.com/in/devansh-choudhary1007" target="_blank" rel="noopener">LinkedIn <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+          <a class="tl" href="https://github.com/Devansh-1007" target="_blank" rel="noopener">GitHub <svg class="i" aria-hidden="true"><use href="#i-ne"/></svg></a>
+          <a class="tl" href="Devansh_Choudhary_Resume.pdf" download>Resume PDF <svg class="i" aria-hidden="true"><use href="#i-dn"/></svg></a>
+        </div>
+        <p class="where mono">Pune, India · open to relocation</p>
+      </div>
     </div>
-  </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <section class="oauth" id="n8n-jobhunt" aria-labelledby="n8n-h">
-      <h2 id="n8n-h">n8n JobHunt</h2>
-      <p>n8n JobHunt is a personal automation run by Devansh Choudhary on his own computer. It reads job-alert emails from his own Gmail account and keeps a job-application tracker in his own Google Sheets.</p>
-      <p>It is not a public service and has no other users.</p>
-      <p><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:choudhary.devansh1007@gmail.com">choudhary.devansh1007@gmail.com</a> · <a href="https://github.com/Devansh-1007">GitHub</a></p>
-    </section>
-    <p class="copy">© 2026 Devansh Choudhary</p>
+    <div class="foot grid">
+      <section class="oauth" id="n8n-jobhunt" aria-labelledby="n8n-h">
+        <h2 id="n8n-h">n8n JobHunt</h2>
+        <p>n8n JobHunt is a personal automation run by Devansh Choudhary on his own computer. It reads job-alert emails from his own Gmail account and keeps a job-application tracker in his own Google Sheets.</p>
+        <p>It is not a public service and has no other users.</p>
+        <p><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:choudhary.devansh1007@gmail.com">choudhary.devansh1007@gmail.com</a> · <a href="https://github.com/Devansh-1007">GitHub</a></p>
+      </section>
+      <section class="colo" aria-labelledby="colo-h">
+        <h2 id="colo-h">Colophon</h2>
+        <p>One HTML file, no build step, hosted on GitHub Pages. Set in Switzer, Newsreader and IBM Plex Mono. Motion by GSAP and Lenis, switched off when your system asks for reduced motion.</p>
+      </section>
+    </div>
+    <div class="base"><span>© 2026 Devansh Choudhary</span><a href="#top">Back to top <svg class="i" aria-hidden="true"><use href="#i-up"/></svg></a></div>
   </div>
 </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" integrity="sha384-z+kih++H4MusvnV4RVSUxpzFn/GVoeNl+dnM4RUkmy8lIBvvB4E1q9sINYhS9Bcj" crossorigin="anonymous" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motion = !reduce && !!(window.gsap && window.ScrollTrigger && window.SplitText);
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const once = (el, fn) => {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); fn(); } }, { rootMargin: '0px 0px -25% 0px' });
+    io.observe(el);
+  };
+
+  const clock = $('#clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hour12: false });
+  const tick = () => { clock.textContent = fmt.format(new Date()); };
+  tick(); setInterval(tick, 15000);
+  $('#clock-wrap').hidden = false;
+
+  const bar = $('.progress i');
+  let queued = false;
+  const progress = () => {
+    queued = false;
+    const h = root.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${h > 0 ? Math.min(scrollY / h, 1) : 0})`;
+  };
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(progress); } }, { passive: true });
+  progress();
+
+  const links = $$('.nav a');
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
+  }), { rootMargin: '-40% 0px -55% 0px' });
+  $$('main section[id]').forEach(s => spy.observe(s));
+
+  const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+  const ago = iso => {
+    const d = (Date.parse(iso) - Date.now()) / 864e5, a = Math.abs(d);
+    if (a < 1) return rtf.format(Math.round(d * 24), 'hour');
+    if (a < 45) return rtf.format(Math.round(d), 'day');
+    if (a < 365) return rtf.format(Math.round(d / 30), 'month');
+    return rtf.format(Math.round(d / 365), 'year');
+  };
+  $$('[data-repo]').forEach(el => fetch('https://api.github.com/repos/' + el.dataset.repo)
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => { el.textContent = 'last push ' + ago(d.pushed_at); el.hidden = false; })
+    .catch(() => {}));
+
+  const status = $('#copy-status');
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(b.dataset.copy);
+      b.textContent = 'Copied'; status.textContent = 'Email address copied';
+      setTimeout(() => { b.textContent = 'Copy'; status.textContent = ''; }, 1800);
+    } catch {}
+  }));
+
+  const race = $('#race');
+  const MAX = +race.dataset.max;
+  const lanes = $$('.lane', race).map(l => ({ ms: parseFloat(l.querySelector('output').textContent), i: $('i', l), o: $('output', l) }));
+  let raceRaf;
+  const setLane = (l, t) => { l.i.style.setProperty('--s', t / MAX); l.o.textContent = Math.round(t) + ' ms'; };
+  const runRace = () => {
+    cancelAnimationFrame(raceRaf);
+    const t0 = performance.now();
+    const step = now => {
+      const e = now - t0;
+      lanes.forEach(l => setLane(l, Math.min(e, l.ms)));
+      if (e < MAX) raceRaf = requestAnimationFrame(step);
+    };
+    raceRaf = requestAnimationFrame(step);
+  };
+
+  const recon = $('#recon'), cv = $('canvas', recon), ctx = cv.getContext('2d');
+  const N = 10000, M = 8900, DUR = 2000;
+  const matchedEl = $('[data-matched]', recon), secsEl = $('[data-secs]', recon);
+  let seed = 20260921;
+  const rnd = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
+  const order = Array.from({ length: N }, (_, i) => i);
+  for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  let shown = M, grid, reconRaf;
+  const color = n => getComputedStyle(recon).getPropertyValue(n).trim();
+  const layout = () => {
+    const w = cv.parentElement.clientWidth;
+    const cols = w >= 760 ? 200 : 100, rows = N / cols;
+    const pitch = Math.max(3, Math.floor((w + 1) / cols)), gap = 1, cell = pitch - gap;
+    const W = cols * pitch - gap, H = rows * pitch - gap, dpr = Math.min(devicePixelRatio || 1, 2);
+    cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    grid = { cols, pitch, cell };
+  };
+  const fill = idx => ctx.fillRect((idx % grid.cols) * grid.pitch, Math.floor(idx / grid.cols) * grid.pitch, grid.cell, grid.cell);
+  const draw = () => {
+    layout();
+    ctx.fillStyle = color('--line');
+    for (let i = 0; i < N; i++) fill(i);
+    ctx.fillStyle = color('--acc');
+    for (let k = 0; k < shown; k++) fill(order[k]);
+  };
+  const runRecon = () => {
+    cancelAnimationFrame(reconRaf);
+    shown = 0; draw();
+    const t0 = performance.now();
+    const step = now => {
+      const p = Math.min((now - t0) / DUR, 1), target = Math.round(M * p);
+      ctx.fillStyle = color('--acc');
+      for (; shown < target; shown++) fill(order[shown]);
+      matchedEl.textContent = shown.toLocaleString('en-US');
+      secsEl.textContent = '≈ ' + (2 * p).toFixed(1) + ' s';
+      if (p < 1) reconRaf = requestAnimationFrame(step);
+    };
+    reconRaf = requestAnimationFrame(step);
+  };
+  new ResizeObserver(() => draw()).observe(cv.parentElement);
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+
+  $$('[data-play]').forEach(b => b.addEventListener('click', () => (b.dataset.play === 'race' ? runRace : runRecon)()));
+  if (!reduce) {
+    lanes.forEach(l => setLane(l, 0));
+    once(race, runRace);
+    shown = 0; matchedEl.textContent = '0'; secsEl.textContent = '≈ 0.0 s';
+    once(recon, runRecon);
+  }
+  draw();
+
+  console.log('%cHello, fellow developer.', 'font:600 14px system-ui');
+  console.log('This page is a single HTML file with no build step: https://github.com/Devansh-1007/Devansh-1007.github.io');
+
+  if (!motion) { root.classList.remove('anim'); return; }
+
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+
+  let lenis;
+  if (window.Lenis) {
+    lenis = new Lenis({ lerp: 0.11 });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a || a.classList.contains('skip') || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
+      const target = a.hash.length > 1 ? $(a.hash) : null;
+      if (!target) return;
+      e.preventDefault();
+      lenis.scrollTo(target.id === 'top' ? 0 : target, { offset: -72, duration: 1.3 });
+      history.replaceState(null, '', a.hash === '#top' ? location.pathname : a.hash);
+    });
+  }
+
+  const fontsReady = Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]);
+  fontsReady.then(() => {
+    const name = SplitText.create('.name .w', { type: 'chars', charsClass: 'ch' });
+    gsap.timeline({ defaults: { ease: 'expo.out' }, onComplete: () => name.revert() })
+      .from(name.chars, { yPercent: 112, duration: 1.25, stagger: 0.032 })
+      .from('.hero .fade', { y: 18, autoAlpha: 0, duration: 1, stagger: 0.08, ease: 'power3.out' }, 0.35);
+    root.classList.remove('anim');
+
+    $$('.sec-head h2, .proj-name').forEach(el => {
+      const s = SplitText.create(el, { type: 'lines', mask: 'lines', linesClass: 'ln' });
+      gsap.from(s.lines, {
+        yPercent: 112, duration: 1.1, ease: 'expo.out', stagger: 0.09,
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+        onComplete: () => s.revert()
+      });
+    });
+
+    $$('.bar-list').forEach(list => gsap.from($$('.bar i', list), {
+      scaleX: 0, duration: 1.4, ease: 'expo.out', stagger: 0.1,
+      scrollTrigger: { trigger: list, start: 'top 85%', once: true }
+    }));
+
+    gsap.from('.loglines li', {
+      autoAlpha: 0, x: -10, duration: 0.45, ease: 'power2.out', stagger: 0.26,
+      scrollTrigger: { trigger: '.loglines', start: 'top 80%', once: true }
+    });
+
+    ScrollTrigger.refresh();
+  });
+});
+</script>
 </body>
 </html>
